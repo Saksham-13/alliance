@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #070b12;
+  --surface: #0f1623;
+  --surface-elevated: #172033;
+  --border: #25324a;
+  --accent: #f59e0b;
+  --danger: #ef4444;
+  --ally: #10b981;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: #e2e8f0;
+  min-height: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom subtle grid scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #25324a;
+  border-radius: 9999px;
+}
